@@ -1,3 +1,12 @@
 ## Ignores folders
 .vs
+.vscode/
 *_out
+/build/
+/bin/
+/src/source/Source_DSphMoorDynPlus/build/
+/src/source/Source_DSphMoorDynPlus/build-make/
+/src/VS/Intermediate/
+/src/VS/*.vcxproj.user
+*.vcxproj.filters
+*.pdb
